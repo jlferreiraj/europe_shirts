@@ -1,0 +1,48 @@
+{
+    "nav": {
+        "marketplace": "Mercado",
+        "legitCheck": "Verificação",
+        "community": "Comunidade",
+        "swaps": "Trocas",
+        "admin": "Admin",
+        "signIn": "Entrar",
+        "home": "Home",
+        "sell": "Vender Camisola",
+        "dashboard": "Meu Painel"
+    },
+    "hero": {
+        "title1": "O COLECTIVO",
+        "title2": "DE CAMISOLAS",
+        "subtitle": "Descubra, verifique e troque as camisolas de futebol mais icónicas de todas as eras. Dos clássicos dos anos 90 aos grails modernos.",
+        "cta": "Explorar Mercado",
+        "howItWorks": "Como Funciona"
+    },
+    "product": {
+        "buyNow": "Comprar Agora",
+        "makeOffer": "Fazer Oferta",
+        "proposeSwap": "Propor Troca",
+        "description": "Descrição",
+        "details": "Detalhes",
+        "condition": "Condição",
+        "era": "Era",
+        "size": "Tamanho",
+        "brand": "Marca",
+        "communityApprovals": "Aprovações da Comunidade",
+        "sellerReputation": "Reputação do Vendedor",
+        "proCollector": "Colecionador Pro",
+        "positiveFeedback": "Feedback Positivo",
+        "totalSales": "Vendas Totais",
+        "responseTime": "Tempo de Resposta",
+        "viewCollection": "Ver Coleção",
+        "qa": "P&R do Produto",
+        "askQuestion": "Faça uma pergunta sobre esta camisola...",
+        "send": "Enviar",
+        "comments": "Comentários"
+    },
+    "marketplace": {
+        "title": "MERCADO",
+        "search": "Pesquisar por equipa, jogador ou era...",
+        "all": "Todas as Eras",
+        "noResults": "Nenhuma camisola encontrada para a sua pesquisa."
+    }
+}

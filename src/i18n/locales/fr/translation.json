@@ -1,0 +1,48 @@
+{
+    "nav": {
+        "marketplace": "Marché",
+        "legitCheck": "Légit Check",
+        "community": "Communauté",
+        "swaps": "Échanges",
+        "admin": "Admin",
+        "signIn": "Connexion",
+        "home": "Accueil",
+        "sell": "Vendre un Maillot",
+        "dashboard": "Mon Tableau de Bord"
+    },
+    "hero": {
+        "title1": "LE COLLECTIF",
+        "title2": "DES MAILLOTS",
+        "subtitle": "Découvrez, vérifiez et échangez les maillots de football les plus emblématiques de toutes les époques. Des classiques des années 90 aux pépites modernes.",
+        "cta": "Explorer le Marché",
+        "howItWorks": "Comment ça Marche"
+    },
+    "product": {
+        "buyNow": "Acheter Maintenant",
+        "makeOffer": "Faire une Offre",
+        "proposeSwap": "Proposer un Échange",
+        "description": "Description",
+        "details": "Détails",
+        "condition": "Condition",
+        "era": "Époque",
+        "size": "Taille",
+        "brand": "Marque",
+        "communityApprovals": "Approbations de la Communauté",
+        "sellerReputation": "Réputation du Vendeur",
+        "proCollector": "Collectionneur Pro",
+        "positiveFeedback": "Avis Positifs",
+        "totalSales": "Ventes Totales",
+        "responseTime": "Temps de Réponse",
+        "viewCollection": "Voir la Collection",
+        "qa": "Q&R du Produit",
+        "askQuestion": "Posez une question sur ce maillot...",
+        "send": "Envoyer",
+        "comments": "Commentaires"
+    },
+    "marketplace": {
+        "title": "MARCHÉ",
+        "search": "Rechercher par équipe, joueur ou époque...",
+        "all": "Toutes les Époques",
+        "noResults": "Aucun maillot trouvé pour votre recherche."
+    }
+}

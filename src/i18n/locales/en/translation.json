@@ -1,0 +1,48 @@
+{
+    "nav": {
+        "marketplace": "Marketplace",
+        "legitCheck": "Legit Check",
+        "community": "Community",
+        "swaps": "Swaps",
+        "admin": "Admin",
+        "signIn": "Sign In",
+        "home": "Home",
+        "sell": "Sell a Jersey",
+        "dashboard": "My Dashboard"
+    },
+    "hero": {
+        "title1": "THE EUROPEAN",
+        "title2": "KIT COLLECTIVE",
+        "subtitle": "Discover, verify, and trade the most iconic football shirts from every era. From the 90s classics to modern grails.",
+        "cta": "Explore Marketplace",
+        "howItWorks": "How it Works"
+    },
+    "product": {
+        "buyNow": "Buy Now",
+        "makeOffer": "Make Offer",
+        "proposeSwap": "Propose Swap",
+        "description": "Description",
+        "details": "Details",
+        "condition": "Condition",
+        "era": "Era",
+        "size": "Size",
+        "brand": "Brand",
+        "communityApprovals": "Community Approvals",
+        "sellerReputation": "Seller Reputation",
+        "proCollector": "Pro Collector",
+        "positiveFeedback": "Positive Feedback",
+        "totalSales": "Total Sales",
+        "responseTime": "Response Time",
+        "viewCollection": "View Collection",
+        "qa": "Product Q&A",
+        "askQuestion": "Ask a question about this shirt...",
+        "send": "Send",
+        "comments": "Comments"
+    },
+    "marketplace": {
+        "title": "MARKETPLACE",
+        "search": "Search by team, player, or era...",
+        "all": "All Eras",
+        "noResults": "No jerseys found matching your search."
+    }
+}

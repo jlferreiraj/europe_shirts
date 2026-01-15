@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1a1a1a;
+  --color-accent: #ff4d4d;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+body {
+  @apply bg-[#f8f9fa] text-primary antialiased;
+}
